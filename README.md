@@ -7,7 +7,7 @@ apt install figlet
 ```
 2. make bashrc (optional)
 ```bash
-touch bashrc
+touch .bashrc
 ```
 3. done
 ```bash
